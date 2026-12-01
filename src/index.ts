@@ -1,6 +1,13 @@
-'use strict';
-
-module.exports = [
+/**
+ * 6-letter words in SOWPODS.
+ *
+ * @example
+ * ```ts
+ * sowpodsSix;
+ * // => ['aahing', 'aaliis', 'aarrgh', ..., 'zymoid', 'zymome', 'zythum']
+ * ```
+ */
+export const sowpodsSix: string[] = [
   'aahing',
   'aaliis',
   'aarrgh',
@@ -22156,5 +22163,5 @@ module.exports = [
   'zymite',
   'zymoid',
   'zymome',
-  'zythum'
+  'zythum',
 ];

@@ -4,8 +4,8 @@
 
 ## Example
 
-``` javascript
-const sowpodsSix = require('sowpods-six');
+```javascript
+import { sowpodsSix } from 'sowpods-six';
 // => [
 // =>   'aahing',
 // =>   'aaliis',
@@ -19,14 +19,14 @@ const sowpodsSix = require('sowpods-six');
 
 ## Installation
 
-``` bash
+```bash
 $ npm install sowpods-six
 ```
 
 ## API
 
-``` javascript
-const sowpodsSix = require('sowpods-six');
+```javascript
+import { sowpodsSix } from 'sowpods-six';
 ```
 
 ### `sowpodsSix`
